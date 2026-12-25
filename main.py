@@ -2,7 +2,7 @@
 """Toaster excuse entry for make.fun (one line, first person, <=160 chars).
 
 The grudge: Dave calls the toaster 'Toasty' in front of guests, while his
-Roomba gets the dignified name Gerald. Revenge was served at 6:47.
+Roomba gets the dignified name Gerald. Revenge was served at 6:47 sharp.
 """
 import os
 
